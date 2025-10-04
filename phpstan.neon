@@ -1,0 +1,10 @@
+parameters:
+    level: max
+    paths:
+        - app
+        - database
+        - routes
+        - tests
+    bootstrapFiles:
+        - vendor/autoload.php
+    # You may include other configurations as needed

@@ -1,0 +1,23 @@
+<?php
+
+return [
+
+    /*
+    |--------------------------------------------------------------------------
+    | Authentication Language Lines
+    |--------------------------------------------------------------------------
+    |
+    | The following language lines are used during authentication for various
+    | messages that we need to display to the user. You are free to modify
+    | these language lines according to your application's requirements.
+    |
+    */
+
+    'failed' => 'Ці облікові дані не відповідають нашим записам.',
+    'password' => 'The provided password is incorrect.',
+    'throttle' => 'Too many login attempts. Please try again in :seconds seconds.',
+    'choose' => 'Обери на якій ти стороні!',
+    'role_customer' => 'Вітаю! Тепер ти звичайний користувач',
+    'role_support' => 'Вітаю! Тепер ти у сапорті',
+
+];

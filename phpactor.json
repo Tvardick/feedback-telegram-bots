@@ -1,0 +1,23 @@
+{
+    "phpactor": {
+        "diagnostics": {
+            "phpstan": {
+                "enabled": true,
+                "paths": [
+                    "app",
+                    "database",
+                    "routes",
+                    "tests"
+                ]
+            }
+        },
+        "services": {
+            "laravel": {
+                "enabled": true
+            }
+        },
+        "completion": {
+            "enabled": true
+        }
+    }
+}

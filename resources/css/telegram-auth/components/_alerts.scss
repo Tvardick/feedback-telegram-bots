@@ -1,0 +1,35 @@
+.telegram-alert {
+    border: none;
+    border-radius: 0.75rem;
+
+    &.alert-danger {
+        background-color: #f8d7da;
+        color: #721c24;
+
+        .bi {
+            color: #b02a37;
+        }
+    }
+
+    &.alert-success {
+        background-color: #d1e7dd;
+        color: #0f5132;
+
+        .bi {
+            color: #146c43;
+        }
+    }
+
+    &.alert-info {
+        background-color: #cff4fc;
+        color: #055160;
+
+        .bi {
+            color: #0c63e4;
+        }
+    }
+
+    .alert-content {
+        font-weight: 500;
+    }
+}

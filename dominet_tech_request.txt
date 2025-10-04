@@ -1,0 +1,12 @@
+What it can do:
+  Notify customer three and one days before payment
+  Message include button to payment system
+  
+When bot send the message:
+  Custome first allows recive notification
+  Costomer could cancel notify
+  if after get money from customer account balance will be below zero
+
+
+Add getCredit button when customer want to send a support request
+

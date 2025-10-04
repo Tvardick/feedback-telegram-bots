@@ -1,0 +1,375 @@
+{
+    "informer": {
+        "start": {
+            "buttons": [
+                {
+                    "text": "💪Обрати послугу",
+                    "callback_data": "servicesMenu"
+                },
+                {
+                    "text": "🥳Вже Абонент",
+                    "callback_data": "clientMenu"
+                },
+                {
+                    "text": "📱Контакти",
+                    "callback_data": "contactsMenu"
+                }
+            ],
+            "columns": 1
+        },
+        "servicesMenu": {
+            "buttons": [
+                {
+                    "text": "🌐 Інтернет & TV",
+                    "callback_data": "internetMenu"
+                },
+                {
+                    "text": "💼 Для корпоративних клієнтів",
+                    "callback_data": "contractMenu"
+                },
+                {
+                    "text": "🤖Звʼязок з Технічною Підтримкою",
+                    "url": "https://t.me/Dominet_support_bot"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "clientMenu": {
+            "buttons": [
+                {
+                    "text": "💰Оплата",
+                    "callback_data": "howItCosts"
+                },
+                {
+                    "text": "🎁Акції",
+                    "callback_data": "salesMenu"
+                },
+                {
+                    "text": "🚪Особистий кабінет",
+                    "callback_data": "cabinetMenu"
+                },
+                {
+                    "text": "🤖Звʼязок з Технічною Підтримкою",
+                    "url": "https://t.me/Dominet_support_bot"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "salesMenu": {
+            "buttons": [
+                {
+                    "text": "👈🥳Меню \"Вже Абонент\"",
+                    "callback_data": "clientMenu"
+                },
+                {
+                    "text": "🤖Звʼязок з Технічною Підтримкою",
+                    "url": "https://t.me/Dominet_support_bot"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "contactsMenu": {
+            "buttons": [
+                {
+                    "text": "🔷 Офіс у м. Ірпінь",
+                    "url": "https://maps.app.goo.gl/6yyXcyTWvqBm7xnF8"
+                },
+                {
+                    "text": "🔷 Наш канал в Телеграммі",
+                    "url": "https://t.me/dominet_internet"
+                },
+                {
+                    "text": "🔷 Facebook",
+                    "url": "https://www.facebook.com/dominetua"
+                },
+                {
+                    "text": "🤖Звʼязок з Технічною Підтримкою",
+                    "url": "https://t.me/Dominet_support_bot"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "contractMenu": {
+            "buttons": [
+                {
+                    "text": "👈Обрати послугу",
+                    "callback_data": "servicesMenu"
+                },
+                {
+                    "text": "📱Контакти",
+                    "callback_data": "contactsMenu"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "digitalTvMenu": {
+            "buttons": [
+                {
+                    "text": "Перелік каналів",
+                    "url": "https://omegatv.ua/tariffs"
+                },
+                {
+                    "text": "⁉Як встановити додаток",
+                    "callback_data": "howToDownload"
+                },
+                {
+                    "text": "👈🌐 Інтернет & TV",
+                    "callback_data": "internetMenu"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "internetMenu": {
+            "buttons": [
+                {
+                    "text": "🤝Обрати Тариф",
+                    "callback_data": "tariffsMenu"
+                },
+                {
+                    "text": "🖥 ЦифровеТБ",
+                    "callback_data": "digitalTvMenu"
+                },
+                {
+                    "text": "👈Обрати послугу",
+                    "callback_data": "servicesMenu"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "logOut": {
+            "buttons": [
+                {
+                    "text": "💰Оплата",
+                    "callback_data": "howItCosts"
+                },
+                {
+                    "text": "🎁Акції",
+                    "callback_data": "salesMenu"
+                },
+                {
+                    "text": "🚪Особистий кабінет",
+                    "callback_data": "cabinetMenu"
+                },
+                {
+                    "text": "🤖Звʼязок з Технічною Підтримкою",
+                    "url": "https://t.me/Dominet_support_bot"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "cabinetMenu": {
+            "buttons": [
+                {
+                    "text": "🔔Налаштування нагадувань",
+                    "callback_data": "reminderSettings"
+                },
+                {
+                    "text": "👈🚪Вийти",
+                    "callback_data": "logOut"
+                },
+                {
+                    "text": "👈🥳Меню \"Вже Абонент\"",
+                    "callback_data": "clientMenu"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "getCredit": {
+            "buttons": [
+                {
+                    "text": "👈🚪Вийти",
+                    "callback_data": "logOut"
+                },
+                {
+                    "text": "👈🥳Меню \"Вже Абонент\"",
+                    "callback_data": "clientMenu"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "howItCosts": {
+            "buttons": [
+                {
+                    "text": "EasyPay",
+                    "url": "https://easypay.ua/ru/catalog/internet/dominet-dogovir"
+                },
+                {
+                    "text": "City24",
+                    "url": "https://city24.ua/popolnit-internet/dominet"
+                },
+                {
+                    "text": "Portmone",
+                    "url": "https://www.portmone.com.ua/r3/popovnyty-internet-dominet-kyivska-oblast"
+                },
+                {
+                    "text": "Банківські реквізити",
+                    "url": "https://telegra.ph/Rekv%D1%96ziti-Dominet-10-10"
+                },
+                {
+                    "text": "Як оплатити через Монобанк?",
+                    "url": "https://dominet.com.ua/monobank-universal-bank/"
+                },
+                {
+                    "text": "👈🥳Меню Вже Абонент",
+                    "callback_data": "clientMenu"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "howToDownload": {
+            "buttons": [
+                {
+                    "text": "📃Перелік каналів",
+                    "url": "https://omegatv.ua/tariffs"
+                },
+                {
+                    "text": "👈🖥 ЦифровеTV",
+                    "callback_data": "digitalTvMenu"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "tariffsMenu": {
+            "buttons": [
+                {
+                    "text": "👈🌐 Інтернет & TV",
+                    "callback_data": "internetMenu"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "reminderSettings": {
+            "buttons": [
+                {
+                    "text": "🔔 Увімкнути нагадування",
+                    "callback_data": "enableReminders"
+                },
+                {
+                    "text": "🔕 Вимкнути нагадування",
+                    "callback_data": "disableReminders"
+                },
+                {
+                    "text": "👈🥳Меню \"Вже Абонент\"",
+                    "callback_data": "clientMenu"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        },
+        "authenticationRequired": {
+            "buttons": [
+                {
+                    "text": "🔐 Увійти в особистий кабінет",
+                    "web_app": {
+                        "url": " "
+                    }
+                },
+                {
+                    "text": "🤖Звʼязок з Технічною Підтримкою",
+                    "url": "https://t.me/Dominet_support_bot"
+                },
+                {
+                    "text": "🏃Головне Меню",
+                    "callback_data": "start"
+                }
+            ],
+            "columns": 1
+        }
+    },
+    "feedback": {
+        "start": {
+            "buttons": [
+                {
+                    "text": "Написати В ТП",
+                    "callback_data": "help_me"
+                },
+                {
+                    "text": "Повернутися до Основного Бота",
+                    "url": "https://t.me/dominet_bot"
+                }
+            ],
+            "columns": 1
+        },
+        "registration": {
+            "buttons": [
+                {
+                    "text": "Я абонент",
+                    "callback_data": "role_customer"
+                },
+                {
+                    "text": "Я тех-підтримка",
+                    "callback_data": "role_support"
+                }
+            ],
+            "columns": 1
+        },
+        "help_by_role": {
+            "buttons": [
+                {
+                    "text": "Допомога",
+                    "callback_data": "get_help"
+                },
+                {
+                    "text": "Мої статистика",
+                    "callback_data": "my_stats"
+                }
+            ],
+            "columns": 2
+        }
+    }
+}
